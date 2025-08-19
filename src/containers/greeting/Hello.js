@@ -6,11 +6,9 @@ class FeelingProud extends Component {
     return (
       <svg
         xmlns="http://www.w3.org/2000/svg"
-        width="800"
-        height="1800"
-        // viewBox = min-x  min-y  width   height
-        viewBox="20 0 800 1800"
-        // preserveAspectRatio="xMaxYMin meet"
+        width="711.1879"
+        height="669.68268"
+        viewBox="40 0 771.1879 669.68268"
       >
         <g
           id="Group_146"
