@@ -7,6 +7,8 @@ import DataScienceImg from "./DataScienceImg";
 import FullStackImg from "./FullStackImg";
 import CloudInfraImg from "./CloudInfraImg";
 import DesignImg from "./DesignImg";
+import FirmwareImg from "./FirmwareImg";
+import CloudHostingImg from "./CloudHostingImg";
 
 function GetSkillSvg(props) {
   if (props.fileName === "DataScienceImg")
@@ -15,7 +17,13 @@ function GetSkillSvg(props) {
     return <FullStackImg theme={props.theme} />;
   else if (props.fileName === "CloudInfraImg")
     return <CloudInfraImg theme={props.theme} />;
-  return <DesignImg theme={props.theme} />;
+  else if (props.fileName === "DesignImg")
+    return <DesignImg theme={props.theme} />;
+  else if (props.fileName === "FirmwareImg")
+    return <FirmwareImg theme={props.theme} />;
+  else if (props.fileName === "CloudHostingImg")
+    return <CloudHostingImg theme={props.theme} />;
+  return null;
 }
 
 class SkillSection extends Component {

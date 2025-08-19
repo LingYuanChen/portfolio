@@ -105,8 +105,12 @@ class ExperienceCard extends Component {
                   marginTop: 20,
                 }}
               >
-                <div className="repo-description" />
-                {experience["description"]}
+                <div
+                  className="repo-description"
+                  style={{ whiteSpace: "pre-line" }}
+                >
+                  {experience["description"]}
+                </div>
               </div>
             </div>
           </div>

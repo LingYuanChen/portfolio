@@ -2,8 +2,9 @@ import React, { Component } from "react";
 import "./Header.css";
 import { Fade } from "react-reveal";
 import { NavLink, Link } from "react-router-dom";
-import { greeting, settings } from "../../portfolio.js";
+import { settings } from "../../portfolio.js";
 import SeoHeader from "../seoHeader/SeoHeader";
+import Avatar from "./Avatar";
 
 const onMouseEnter = (event, color) => {
   const el = event.target;
@@ -25,11 +26,13 @@ class Header extends Component {
         <div>
           <header className="header">
             <NavLink to={link} tag={Link} className="logo">
-              <span style={{ color: theme.text }}> &lt;</span>
-              <span className="logo-name" style={{ color: theme.text }}>
-                {greeting.logo_name}
-              </span>
-              <span style={{ color: theme.text }}>/&gt;</span>
+              {/* <span style={{ color: theme.text }}> &lt;</span> */}
+              {/* <span className="logo-name" style={{ color: theme.text }}>
+                Ling-Yuan
+              </span> */}
+
+              <Avatar theme={theme} className="header-avatar" />
+              {/* <span style={{ color: theme.text }}>/&gt;</span> */}
             </NavLink>
             <input className="menu-btn" type="checkbox" id="menu-btn" />
             <label className="menu-icon" htmlFor="menu-btn">

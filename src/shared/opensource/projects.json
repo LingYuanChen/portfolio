@@ -1,99 +1,99 @@
 {
   "data": [
     {
-      "id": "R_kgDOJWL0-g",
-      "name": "mdp-diffusion",
-      "createdAt": "2023-04-13T04:18:19Z",
-      "url": "https://github.com/ashutosh1919/mdp-diffusion",
-      "description": "Text-guided image editing by manipulating diffusion path without any training.",
-      "isFork": false,
+      "id": "R_kgDOIk82Cg",
+      "name": "paymentsplitter",
+      "createdAt": "2022-12-07T23:11:17Z",
+      "url": "https://github.com/LingYuanChen/paymentsplitter",
+      "description": null,
+      "isFork": true,
       "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos-python"
-        },
-        {
-          "name": "Shell",
-          "iconifyClass": "simple-icons:shell"
-        },
-        {
-          "name": "Jupyter Notebook",
-          "iconifyClass": "logos-jupyter"
-        }
-      ]
-    },
-    {
-      "id": "R_kgDOG_vYHA",
-      "name": "explainable-cnn",
-      "createdAt": "2022-03-13T20:41:33Z",
-      "url": "https://github.com/ashutosh1919/explainable-cnn",
-      "description": "📦 PyTorch based visualization package for generating layer-wise explanations for CNNs.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos-python"
-        }
-      ]
-    },
-    {
-      "id": "MDEwOlJlcG9zaXRvcnkyNDU0NjcyNzQ=",
-      "name": "masterPortfolio",
-      "createdAt": "2020-03-06T16:26:54Z",
-      "url": "https://github.com/ashutosh1919/masterPortfolio",
-      "description": "🔥 The Complete Customizable Software Developer Portfolio Template which lets you showcase your work and provides each and every detail about you as Software Developer.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "HTML",
-          "iconifyClass": "logos-html-5"
-        },
-        {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
-        },
         {
           "name": "JavaScript",
           "iconifyClass": "logos-javascript"
         },
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDONfGsRQ",
+      "name": "scout-app-backend",
+      "createdAt": "2024-12-18T02:51:05Z",
+      "url": "https://github.com/LingYuanChen/scout-app-backend",
+      "description": "Scout-Backend is the backend system for managing scout-related events, attendance, and logistics. Built with FastAPI and PostgreSQL, this API-powered backend provides features",
+      "isFork": false,
+      "languages": [
         {
           "name": "Dockerfile",
           "iconifyClass": "simple-icons:docker"
+        },
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        },
+        {
+          "name": "Shell",
+          "iconifyClass": "simple-icons:shell"
         }
       ]
     },
     {
-      "id": "R_kgDOG0_8uQ",
-      "name": "react-awesome-shapes",
-      "createdAt": "2022-02-11T14:50:20Z",
-      "url": "https://github.com/ashutosh1919/react-awesome-shapes",
-      "description": "🌀 Insert Awesome Shapes into Your React Site with Ease.",
-      "isFork": false,
+      "id": "R_kgDOPgJFkA",
+      "name": "LambdaTrip",
+      "createdAt": "2025-08-18T20:22:07Z",
+      "url": "https://github.com/LingYuanChen/LambdaTrip",
+      "description": "AI-Powered Landmark Analysis & Chrome Extension",
+      "isFork": true,
       "languages": [
         {
-          "name": "HTML",
-          "iconifyClass": "logos-html-5"
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
+        },
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
         },
         {
           "name": "CSS",
           "iconifyClass": "logos-css-3"
         },
         {
-          "name": "Shell",
-          "iconifyClass": "simple-icons:shell"
-        },
-        {
-          "name": "JavaScript",
-          "iconifyClass": "logos-javascript"
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
         }
       ]
     },
     {
-      "id": "R_kgDOGcPKSQ",
-      "name": "neuro-symbolic-sudoku-solver",
-      "createdAt": "2021-11-26T17:56:07Z",
-      "url": "https://github.com/ashutosh1919/neuro-symbolic-sudoku-solver",
-      "description": "⚙️ Solving sudoku using Deep Reinforcement learning in combination with powerful symbolic representations.",
+      "id": "R_kgDOOA7U4w",
+      "name": "Network-Based-Recommendation-System-Enhancement",
+      "createdAt": "2025-02-28T09:26:29Z",
+      "url": "https://github.com/LingYuanChen/Network-Based-Recommendation-System-Enhancement",
+      "description": null,
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "Shell",
+          "iconifyClass": "simple-icons:shell"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOO_UL3g",
+      "name": "ByteMyMood",
+      "createdAt": "2025-06-21T04:41:34Z",
+      "url": "https://github.com/Comida-For-Familias-Inc/ByteMyMood",
+      "description": null,
       "isFork": false,
       "languages": [
         {
@@ -103,16 +103,24 @@
       ]
     },
     {
-      "id": "MDEwOlJlcG9zaXRvcnkzMjU5NDM1MTE=",
-      "name": "react-liquidswipe",
-      "createdAt": "2021-01-01T08:31:51Z",
-      "url": "https://github.com/ashutosh1919/react-liquidswipe",
-      "description": "🚀 Smooth Liquid Swipe Animation to transition between different components.",
+      "id": "R_kgDOPCeELA",
+      "name": "LambdaTrip",
+      "createdAt": "2025-06-26T19:22:04Z",
+      "url": "https://github.com/Comida-For-Familias-Inc/LambdaTrip",
+      "description": "AI-Powered Landmark Analysis & Chrome Extension",
       "isFork": false,
       "languages": [
         {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
           "name": "JavaScript",
           "iconifyClass": "logos-javascript"
+        },
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
         },
         {
           "name": "CSS",
